@@ -1,0 +1,19 @@
+apiversion: v1
+kind: Pod
+metadata: 
+  name: annotations-demo
+  labels: 
+    project: roboshop
+    component: frontend
+    tier: frontend
+    team: roboshop
+  annotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "9090"
+    prometheus.io/path: "/metrics"
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.26
+    ports:
+    - containerPort: 80
