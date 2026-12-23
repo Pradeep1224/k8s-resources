@@ -9,6 +9,6 @@ spec:
     image: nginx:1.26
     ports:
     - containerPort: 80
-  - image: almalinx:9
-    name: almalinx
+  - image: almalinux:9
+    name: almalinux
     command: ["sleep", "300"]
