@@ -4,13 +4,12 @@ metadata:
   name: nginx
   labels: 
     app: nginx
-    purpose: deployment
 spec:
   replicas: 3
   selector:
     matchLabels:
       app: nginx
-      purpose: deployment
+      purpose: deployemnt
       # POD definition
   template:
     metadata:
