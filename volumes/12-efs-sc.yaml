@@ -1,0 +1,11 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: roboshop-efs
+provisioner: efs.csi.aws.com
+parameters:
+  provisioningMode: efs-ap          # Creates a dedicated EFS Access Point per PVC
+  fileSystemId: fs-0d6921543050d3871 # Replace with your actual EFS File System ID
+  directoryPerms: "700"             # Permissions for the root directory of the Access Point
+  basePath: "/dynamic_provisioning" # Optional: base folder inside EFS for all PVCs
+
